@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Priyadharshini Sakthivel | Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080b18;
+            color: white;
+            line-height: 1.7;
+        }
+
+        :root {
+            --purple: #a855f7;
+            --blue: #38bdf8;
+            --card: #12182b;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #0d1223;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: var(--purple);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: var(--blue);
+        }
+
+        section {
+            padding: 85px 10%;
+        }
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .home h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .home h1 span {
+            background: linear-gradient(90deg, #a855f7, #38bdf8);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .home h2 {
+            color: var(--blue);
+            font-size: 22px;
+        }
+
+        .home p {
+            max-width: 650px;
+            margin: 20px 0;
+            color: #cbd5e1;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(90deg, #9333ea, #2563eb);
+            border-radius: 25px;
+            color: white;
+            text-decoration: none;
+            margin-top: 15px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: var(--purple);
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #94a3b8;
+            margin-bottom: 35px;
+        }
+
+        .about-text {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            color: #cbd5e1;
+        }
+
+        .info-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #26334e;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: var(--purple);
+        }
+
+        .card h3 {
+            color: var(--blue);
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #171f38;
+            border: 1px solid #8245c5;
+            padding: 12px 25px;
+            border-radius: 25px;
+            color: #e9d5ff;
+        }
+
+        .project-card {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .project-card ul {
+            padding-left: 20px;
+            color: #cbd5e1;
+        }
+
+        .certificates {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .certificate {
+            text-align: center;
+        }
+
+        .certificate a {
+            color: var(--blue);
+            text-decoration: none;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            color: var(--blue);
+            text-decoration: none;
+            margin: 10px;
+            display: inline-block;
+        }
+
+        footer {
+            background: #0d1223;
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .home h1 {
+                font-size: 34px;
+            }
+
+            section {
+                padding: 65px 6%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">Priya.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<section class="home" id="home">
+
+    <h2>Hello, I'm</h2>
+
+    <h1><span>Priyadharshini Sakthivel</span></h1>
+
+    <h2>Computer Science Engineering Student</h2>
+
+    <p>
+        BE CSE - Cyber Security Student | Aspiring Software Developer |
+        Learner | Tech Enthusiast
+    </p>
+
+    <p>
+        Welcome to my personal portfolio!
+        I enjoy exploring technology, learning new skills
+        and developing creative solutions through projects.
+    </p>
+
+    <a href="#about" class="btn">Explore My Portfolio</a>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p class="subtitle">A little introduction about myself</p>
+
+    <div class="about-text">
+
+        I am Priyadharshini Sakthivel, a Computer Science and
+        Engineering student specialising in Cyber Security at
+        KPR Institute of Engineering and Technology.
+
+        I am interested in software development, programming
+        and emerging technologies. I enjoy learning new concepts,
+        participating in technical activities and working on
+        projects that solve real-world problems.
+
+        My goal is to become a skilled software developer
+        and continuously improve my technical knowledge.
+
+    </div>
+
+    <div class="info-container">
+
+        <div class="card">
+            <h3>Education</h3>
+            <p>BE Computer Science and Engineering - Cyber Security</p>
+        </div>
+
+        <div class="card">
+            <h3>Institution</h3>
+            <p>KPR Institute of Engineering and Technology</p>
+        </div>
+
+        <div class="card">
+            <h3>Interests</h3>
+            <p>Software Development, Programming, Cybersecurity and Technology</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2 class="section-title">My Skills</h2>
+
+    <p class="subtitle">Technologies and areas I am exploring</p>
+
+    <div class="skills-container">
+
+        <div class="skill">C Programming</div>
+        <div class="skill">Python - Learning</div>
+        <div class="skill">Cybersecurity</div>
+        <div class="skill">HTML - Learning</div>
+        <div class="skill">CSS - Learning</div>
+        <div class="skill">MATLAB</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Teamwork</div>
+        <div class="skill">Communication</div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <p class="subtitle">
+        Ideas transformed into practical learning experiences
+    </p>
+
+    <div class="card project-card">
+
+        <h3>Smart Saline Monitoring System</h3>
+
+        <p>
+            A smart monitoring system designed to monitor
+            saline bottle levels and alert healthcare staff
+            when the saline level becomes low.
+        </p>
+
+        <br>
+
+        <h3>Components Used</h3>
+
+        <ul>
+            <li>ESP32</li>
+            <li>Weight Sensor</li>
+            <li>Saline Bottle</li>
+            <li>Monitoring Software</li>
+        </ul>
+
+        <br>
+
+        <h3>Project Objective</h3>
+
+        <p>
+            To develop a monitoring system that helps nurses
+            identify low saline levels and improve patient
+            monitoring through timely alerts.
+        </p>
+
+        <br>
+
+        <p><b>Event:</b> Fusion 2026 Hackathon</p>
+
+    </div>
+
+</section>
+
+
+<!-- ACHIEVEMENTS -->
+
+<section id="achievements">
+
+    <h2 class="section-title">Achievements & Certifications</h2>
+
+    <p class="subtitle">
+        Learning, participating and growing
+    </p>
+
+    <div class="certificates">
+
+        <div class="card certificate">
+            <h3>MATLAB Academy</h3>
+            <p>Successfully completed MATLAB Academy coursework.</p>
+            <a href="#" target="_blank">View Certificate →</a>
+        </div>
+
+        <div class="card certificate">
+            <h3>Fusion 2026</h3>
+            <p>Participated in Fusion 2026 Hackathon with a Smart Saline Monitoring project.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p class="subtitle">
+        Feel free to connect with me through the platforms below.
+    </p>
+
+    <div class="contact">
+
+        <h3>Get in Touch</h3>
+
+        <p>
+            I am always interested in learning,
+            connecting with new people and exploring
+            opportunities in technology.
+        </p>
+
+        <br>
+
+        <a href="https://www.linkedin.com/in/priyadharshini-sakthivel-a4538b432/"
+           target="_blank">
+           LinkedIn Profile
+        </a>
+
+        <a href="https://github.com/priyadharshini-1902"
+           target="_blank">
+           GitHub Profile
+        </a>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>Designed with creativity by Priyadharshini | 2026</p>
+
+    <p>© All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
