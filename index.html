@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -149,6 +150,7 @@
 
         .card p {
             color: #cbd5e1;
+            margin-bottom: 8px;
         }
 
         .skills-container {
@@ -178,17 +180,21 @@
 
         .certificates {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 20px;
         }
 
         .certificate {
-            text-align: center;
+            text-align: left;
         }
 
-        .certificate a {
+        .certificate h3 {
             color: var(--blue);
-            text-decoration: none;
+            margin-bottom: 15px;
+        }
+
+        .certificate p {
+            font-size: 14px;
         }
 
         .contact {
@@ -200,6 +206,10 @@
             text-decoration: none;
             margin: 10px;
             display: inline-block;
+        }
+
+        .contact a:hover {
+            color: var(--purple);
         }
 
         footer {
@@ -237,245 +247,355 @@
         }
 
     </style>
+
 </head>
 
 <body>
 
-<header>
+    <!-- HEADER -->
 
-    <div class="logo">Priya.</div>
+    <header>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#contact">Contact</a>
-    </nav>
+        <div class="logo">Priya.</div>
 
-</header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-
-<!-- HOME -->
-
-<section class="home" id="home">
-
-    <h2>Hello, I'm</h2>
-
-    <h1><span>Priyadharshini Sakthivel</span></h1>
-
-    <h2>Computer Science Engineering Student</h2>
-
-    <p>
-        BE CSE - Cyber Security Student | Aspiring Software Developer |
-        Learner | Tech Enthusiast
-    </p>
-
-    <p>
-        Welcome to my personal portfolio!
-        I enjoy exploring technology, learning new skills
-        and developing creative solutions through projects.
-    </p>
-
-    <a href="#about" class="btn">Explore My Portfolio</a>
-
-</section>
+    </header>
 
 
-<!-- ABOUT -->
+    <!-- HOME -->
 
-<section id="about">
+    <section class="home" id="home">
 
-    <h2 class="section-title">About Me</h2>
+        <h2>Hello, I'm</h2>
 
-    <p class="subtitle">A little introduction about myself</p>
+        <h1><span>Priyadharshini Sakthivel</span></h1>
 
-    <div class="about-text">
-
-        I am Priyadharshini Sakthivel, a Computer Science and
-        Engineering student specialising in Cyber Security at
-        KPR Institute of Engineering and Technology.
-
-        I am interested in software development, programming
-        and emerging technologies. I enjoy learning new concepts,
-        participating in technical activities and working on
-        projects that solve real-world problems.
-
-        My goal is to become a skilled software developer
-        and continuously improve my technical knowledge.
-
-    </div>
-
-    <div class="info-container">
-
-        <div class="card">
-            <h3>Education</h3>
-            <p>BE Computer Science and Engineering - Cyber Security</p>
-        </div>
-
-        <div class="card">
-            <h3>Institution</h3>
-            <p>KPR Institute of Engineering and Technology</p>
-        </div>
-
-        <div class="card">
-            <h3>Interests</h3>
-            <p>Software Development, Programming, Cybersecurity and Technology</p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- SKILLS -->
-
-<section id="skills">
-
-    <h2 class="section-title">My Skills</h2>
-
-    <p class="subtitle">Technologies and areas I am exploring</p>
-
-    <div class="skills-container">
-
-        <div class="skill">C Programming</div>
-        <div class="skill">Python - Learning</div>
-        <div class="skill">Cybersecurity</div>
-        <div class="skill">HTML - Learning</div>
-        <div class="skill">CSS - Learning</div>
-        <div class="skill">MATLAB</div>
-        <div class="skill">Problem Solving</div>
-        <div class="skill">Teamwork</div>
-        <div class="skill">Communication</div>
-
-    </div>
-
-</section>
-
-
-<!-- PROJECTS -->
-
-<section id="projects">
-
-    <h2 class="section-title">My Projects</h2>
-
-    <p class="subtitle">
-        Ideas transformed into practical learning experiences
-    </p>
-
-    <div class="card project-card">
-
-        <h3>Smart Saline Monitoring System</h3>
+        <h2>Computer Science Engineering Student</h2>
 
         <p>
-            A smart monitoring system designed to monitor
-            saline bottle levels and alert healthcare staff
-            when the saline level becomes low.
+            BE CSE - Cyber Security Student |
+            Aspiring Software Developer |
+            Learner | Tech Enthusiast
         </p>
-
-        <br>
-
-        <h3>Components Used</h3>
-
-        <ul>
-            <li>ESP32</li>
-            <li>Weight Sensor</li>
-            <li>Saline Bottle</li>
-            <li>Monitoring Software</li>
-        </ul>
-
-        <br>
-
-        <h3>Project Objective</h3>
 
         <p>
-            To develop a monitoring system that helps nurses
-            identify low saline levels and improve patient
-            monitoring through timely alerts.
+            Welcome to my personal portfolio!
+            I enjoy exploring technology, learning new skills
+            and developing creative solutions through projects.
         </p>
 
-        <br>
+        <a href="#about" class="btn">Explore My Portfolio</a>
 
-        <p><b>Event:</b> Fusion 2026 Hackathon</p>
-
-    </div>
-
-</section>
+    </section>
 
 
-<!-- ACHIEVEMENTS -->
+    <!-- ABOUT -->
 
-<section id="achievements">
+    <section id="about">
 
-    <h2 class="section-title">Achievements & Certifications</h2>
+        <h2 class="section-title">About Me</h2>
 
-    <p class="subtitle">
-        Learning, participating and growing
-    </p>
+        <p class="subtitle">A little introduction about myself</p>
 
-    <div class="certificates">
+        <div class="about-text">
 
-        <div class="card certificate">
-            <h3>MATLAB Academy</h3>
-            <p>Successfully completed MATLAB Academy coursework.</p>
-            <a href="#" target="_blank">View Certificate →</a>
+            I am Priyadharshini Sakthivel, a Computer Science and
+            Engineering student specialising in Cyber Security at
+            KPR Institute of Engineering and Technology.
+
+            I am interested in software development, programming
+            and emerging technologies. I enjoy learning new concepts,
+            participating in technical activities and working on
+            projects that solve real-world problems.
+
+            My goal is to become a skilled software developer
+            and continuously improve my technical knowledge.
+
         </div>
 
-        <div class="card certificate">
-            <h3>Fusion 2026</h3>
-            <p>Participated in Fusion 2026 Hackathon with a Smart Saline Monitoring project.</p>
+        <div class="info-container">
+
+            <div class="card">
+                <h3>Education</h3>
+                <p>BE Computer Science and Engineering - Cyber Security</p>
+            </div>
+
+            <div class="card">
+                <h3>Institution</h3>
+                <p>KPR Institute of Engineering and Technology</p>
+            </div>
+
+            <div class="card">
+                <h3>Interests</h3>
+                <p>Software Development, Programming, Cybersecurity and Technology</p>
+            </div>
+
         </div>
 
-    </div>
-
-</section>
+    </section>
 
 
-<!-- CONTACT -->
+    <!-- SKILLS -->
 
-<section id="contact">
+    <section id="skills">
 
-    <h2 class="section-title">Let's Connect</h2>
+        <h2 class="section-title">My Skills</h2>
 
-    <p class="subtitle">
-        Feel free to connect with me through the platforms below.
-    </p>
+        <p class="subtitle">Technologies and areas I am exploring</p>
 
-    <div class="contact">
+        <div class="skills-container">
 
-        <h3>Get in Touch</h3>
+            <div class="skill">C Programming</div>
+            <div class="skill">Python - Learning</div>
+            <div class="skill">Cybersecurity</div>
+            <div class="skill">HTML - Learning</div>
+            <div class="skill">CSS - Learning</div>
+            <div class="skill">MATLAB</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Teamwork</div>
+            <div class="skill">Communication</div>
 
-        <p>
-            I am always interested in learning,
-            connecting with new people and exploring
-            opportunities in technology.
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <p class="subtitle">
+            Ideas transformed into practical learning experiences
         </p>
 
-        <br>
+        <div class="card project-card">
 
-        <a href="https://www.linkedin.com/in/priyadharshini-sakthivel-a4538b432/"
-           target="_blank">
-           LinkedIn Profile
-        </a>
+            <h3>Smart Saline Monitoring System</h3>
 
-        <a href="https://github.com/priyadharshini-1902"
-           target="_blank">
-           GitHub Profile
-        </a>
+            <p>
+                A smart monitoring system designed to monitor
+                saline bottle levels and alert healthcare staff
+                when the saline level becomes low.
+            </p>
 
-    </div>
+            <br>
 
-</section>
+            <h3>Components Used</h3>
+
+            <ul>
+                <li>ESP32</li>
+                <li>Weight Sensor</li>
+                <li>Saline Bottle</li>
+                <li>Monitoring Software</li>
+            </ul>
+
+            <br>
+
+            <h3>Project Objective</h3>
+
+            <p>
+                To develop a monitoring system that helps nurses
+                identify low saline levels and improve patient
+                monitoring through timely alerts.
+            </p>
+
+            <br>
+
+            <p><b>Event:</b> Fusion 2026 Hackathon</p>
+
+        </div>
+
+    </section>
 
 
-<footer>
+    <!-- CERTIFICATIONS -->
 
-    <p>Designed with creativity by Priyadharshini | 2026</p>
+    <section id="certifications">
 
-    <p>© All Rights Reserved.</p>
+        <h2 class="section-title">My Certifications</h2>
 
-</footer>
+        <p class="subtitle">
+            Learning, participating and growing through
+            courses, workshops and technical events
+        </p>
+
+        <div class="certificates">
+
+            <!-- Certificate 1 -->
+
+            <div class="card certificate">
+
+                <h3>AI | E Workshop</h3>
+
+                <p>
+                    <b>Organization:</b> EC-Council
+                </p>
+
+                <p>
+                    <b>Certificate:</b> Certificate of Participation
+                </p>
+
+                <p>
+                    <b>Event:</b> AI | E Workshop
+                </p>
+
+                <p>
+                    <b>Speaker:</b> Vinay Gupta
+                </p>
+
+                <p>
+                    <b>Date:</b> 28 November 2026
+                </p>
+
+            </div>
+
+
+            <!-- Certificate 2 -->
+
+            <div class="card certificate">
+
+                <h3>Smart India Hackathon 2026</h3>
+
+                <p>
+                    <b>Organization:</b>
+                    KPR Institute of Engineering and Technology
+                </p>
+
+                <p>
+                    <b>Event:</b> Internal Hackathon
+                </p>
+
+                <p>
+                    <b>Certificate:</b> Certificate of Participation
+                </p>
+
+                <p>
+                    <b>Project Title:</b>
+                    Software Based Model Development for Design of
+                    Area Specific Shelter for Thermal Comfort Maintenance
+                </p>
+
+                <p>
+                    <b>Date:</b> 10 September 2026
+                </p>
+
+            </div>
+
+
+            <!-- Certificate 3 -->
+
+            <div class="card certificate">
+
+                <h3>Introduction to Internet of Things</h3>
+
+                <p>
+                    <b>Organization:</b>
+                    Cisco Networking Academy
+                </p>
+
+                <p>
+                    <b>Certificate:</b> Certificate of Course Completion
+                </p>
+
+                <p>
+                    <b>Course:</b> Introduction to Internet of Things
+                </p>
+
+                <p>
+                    <b>Issued:</b> 17 November 2026
+                </p>
+
+            </div>
+
+
+            <!-- Existing Certificate 4 -->
+
+            <div class="card certificate">
+
+                <h3>MATLAB Academy</h3>
+
+                <p>
+                    Successfully completed MATLAB Academy coursework.
+                </p>
+
+            </div>
+
+
+            <!-- Existing Achievement 5 -->
+
+            <div class="card certificate">
+
+                <h3>Fusion 2026</h3>
+
+                <p>
+                    Participated in Fusion 2026 Hackathon
+                    with a Smart Saline Monitoring project.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2 class="section-title">Let's Connect</h2>
+
+        <p class="subtitle">
+            Feel free to connect with me through the platforms below.
+        </p>
+
+        <div class="contact">
+
+            <h3>Get in Touch</h3>
+
+            <p>
+                I am always interested in learning,
+                connecting with new people and exploring
+                opportunities in technology.
+            </p>
+
+            <br>
+
+            <a href="https://www.linkedin.com/in/priyadharshini-sakthivel-a4538b432/"
+               target="_blank">
+                LinkedIn Profile
+            </a>
+
+            <a href="https://github.com/priyadharshini-1902"
+               target="_blank">
+                GitHub Profile
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Designed with creativity by Priyadharshini | 2026</p>
+
+        <p>© All Rights Reserved.</p>
+
+    </footer>
 
 </body>
+
 </html>
